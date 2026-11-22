@@ -110,7 +110,7 @@ Team JointOps is based in Pakistan. Handles are Space Apps handles, not GitHub u
 | :--- | :--- | :--- |
 | Shayan Hussain · Team Owner | @rockstarsb | Backend architecture, simulation and integration |
 | AbdulMoiz Yousuf | @moizyousuf | Frontend architecture, screens, controls and accessibility |
-| Owais Iqbal | @owaistar | AI, project management, game design, gameplay and 3D |
+| Owais Iqbal | @owaisiqbal | AI, project management, game design, gameplay and 3D |
 | Zoha Hasan | @zo._ha | Documentation, research, source checks and submission copy |
 | Maha Waris Khan | @mahawaris | Frontend support, UI components and responsive layout |
 | Sultan Nadeem | @sult4n | Systems design, technical strategy, mission mechanics and science integration |
